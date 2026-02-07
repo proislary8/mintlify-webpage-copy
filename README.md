@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mintlify Landing Page Clone
 
 A pixel-perfect recreation of the [Mintlify](https://mintlify.com/) landing page, built to demonstrate modern web development practices using semantic HTML5 and CSS3.
@@ -52,3 +53,6 @@ The design is based on the [Mintlify](https://mintlify.com/) website, aiming for
 ## 📄 License
 
 This project is for educational purposes. All logos and brand assets belong to their respective owners.
+=======
+# mintlify-webpage-copy
+>>>>>>> b2186878d5ce7ac4850467420e2511eb30ab6fab
